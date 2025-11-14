@@ -1,0 +1,18 @@
+use 1bf24cs098database;
+CREATE TABLE ASSIGNED_TO (
+    EMPNO INT,
+    PNO INT,
+    JOB_ROLE VARCHAR(50),
+    PRIMARY KEY (EMPNO, PNO),
+    FOREIGN KEY (EMPNO) REFERENCES EMPLOYEE(EMPNO),
+    FOREIGN KEY (PNO) REFERENCES PROJECT(PNO)
+);
+
+INSERT INTO ASSIGNED_TO VALUES
+(1001, 501, 'HR Analyst'),
+(1002, 502, 'Developer'),
+(1003, 503, 'Finance Officer'),
+(1004, 504, 'Marketing Lead'),
+(1005, 501, 'HR Manager'),
+(1006, 503, 'Finance Head');
+
